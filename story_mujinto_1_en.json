@@ -1,0 +1,802 @@
+{
+  "intro_text": "When you come to, you find yourself lying on a beach, washed ashore by the waves.\nThere is no one around—only palm trees and an unfamiliar jungle stretching out before you.\nWill you be able to escape this strange deserted island?\n\n※ In this game, you will choose actions at each scene.\nYour choices will add to your Survival Points, and at the end, your survival skills will be ranked.",
+  "chapters": {
+
+    "1": {
+      "image": {"type": "video","file": "1-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "The heat of the sand wakes you. This is an unfamiliar shore.\nIn your right hand is a small scrap of paper with hastily scribbled words: “Escape from the deserted island.”\nWhere am I?",
+         "choices": [
+          {
+            "text": "Wash your face with seawater",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "1-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The sting of the cold water clears your head. You wonder: Who am I? Why am I here?",
+              "lp": 4,
+              "next": "2"
+            }
+          },
+          {
+            "text": "Go check the nearby rocky area",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "1-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The sand sinks under you and your legs get caught in quicksand. Nothing useful at the rocks.",
+              "lp": 0,
+              "next": "2"
+            }
+          },
+          {
+            "text": "Head into the forest to avoid the sun",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "1-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You hit your forehead on a branch and trip. You return to the beach.",
+              "lp": 0,
+              "next": "2"
+            }
+          }
+        ]
+      },
+
+    "2": {
+        "image": {"type": "video","file": "2-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "A small path leads into the forest, and behind some rocks you spot what looks like a cave.\nThe beach stretches further ahead as well. Where will you go?",
+        "choices": [
+          {
+            "text": "Peek into the rocky cave",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "2-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "A huge slimy crab lunges at you with its claws. You flee and give up on the cave.",
+              "lp": 0,
+              "next": "50"
+            }
+          },
+          {
+            "text": "Search for a stream deeper in the forest",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "2-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You hear running water and find a small stream—drinkable!",
+              "lp": 5,
+              "next": "3"
+            }
+          },
+          {
+            "text": "Continue exploring along the beach",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "2-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The hot sand burns your bare feet, draining your stamina. Eventually you turn to search for a stream anyway.",
+              "lp": 0,
+              "next": "50"
+            }
+          }
+        ]
+      },
+
+
+    "3": {
+        "image":{"type": "video","file": "3-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Relieved to have found water, hunger soon presses in.\nFruit in the forest, crabs on the beach, or shellfish among the rocks…\nWhere will you search for food?",
+        "choices": [
+          {
+            "text": "Try to catch a crab on the beach",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "3-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "A crab’s sharp claw snaps your hand. In pain, you give up. You decide to search for fruit.",
+              "lp": 0,
+              "next": "51"
+            }
+          },
+          {
+            "text": "Search for fruit in the forest",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "3-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You find colorful fruit. Sweet juice revives you—looks like food won’t be a problem for a while.",
+              "lp": 6,
+              "next": "4"
+            }
+          },
+          {
+            "text": "Collect shellfish among the rocks",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "3-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "As you reach for a glowing shell, a giant octopus emerges from the sea, startling you. You give up and look for fruit instead.",
+              "lp": 0,
+              "next": "51"
+            }
+          }
+        ]
+      },
+
+      "4": {
+        "image": {"type": "video","file": "4-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "After eating, the next task is to find a place to sleep.\nThe base of a great tree in the forest, deep among the rocks, or a boat on the beach—these are the options.",
+        "choices": [
+          {
+            "text": "Rest deep among the rocks",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "4-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Safe at first, but the cold sea breeze chills you and the damp ground makes for poor sleep. You wake stiff and fatigued.",
+              "lp": 0,
+              "next": "5"
+            }
+          },
+          {
+            "text": "Sleep in the boat on the beach",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "4-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The wooden boat seemed comfortable, but at night the tide rises and waves lash against it. You wake with cold symptoms.",
+              "lp": 0,
+              "next": "5"
+            }
+          },
+          {
+            "text": "Rest at the base of a large tree in the forest",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "4-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The natural hollow at the tree’s base is cozy. Laying leaves makes it comfortable, and you can rest well for tomorrow.",
+              "lp": 4,
+              "next": "5"
+            }
+          }
+        ]
+      },
+      "5": {
+      "image": {"type": "video","file": "5-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+      "text": "The morning sun rises, painting the sea in gold.\nQuestions swirl in your mind: Why am I on this island? How did I get here? Even memories of yesterday are unclear.",
+      "next": "6",
+      "choices": []
+    },
+
+      "6": {
+        "image":  {"type": "video","file": "6-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "As you search the forest for breakfast, a giant chameleon appears.\nIt seems to be the ruler of this forest.\nWhat will you do?",
+        "choices": [
+          {
+            "text": "Stay still and watch",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "6-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The chameleon is absorbed in eating fruit and pays no attention to you. Eventually it disappears into the forest.",
+              "lp": 4,
+              "next": "7"
+            }
+          },
+          {
+            "text": "Throw a stone to drive it off",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "6-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You hit it, and the giant chameleon charges at you. You barely avoid serious injury.",
+              "lp": 0,
+              "next": "7"
+            }
+          },
+          {
+            "text": "Try to capture it for food",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "6-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Its tongue lashes out in attack, nearly catching you instead.",
+              "lp": 0,
+              "next": "7"
+            }
+          }
+        ]
+      },
+
+      "7": {
+        "image":  {"type": "video","file": "8-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "After avoiding the giant chameleon, you take a breath. Exiting the forest, a cave appears before you.\nInside, a light shines, and you hear the clang of metal—perhaps a clue for escape lies within.",
+        "choices": [
+          {
+            "text": "Open the wooden box",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "8-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "A swarm of bats bursts out, you stumble back and twist your ankle. No serious injury.",
+              "lp": 0,
+              "next": "52"
+            }
+          },
+          {
+            "text": "Head toward the light",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "8-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You reach an underground lake lit by the glow. You find an old compass—at least now you know directions.",
+              "lp": 5,
+              "next": "8"
+            }
+          },
+          {
+            "text": "Check the source of the metallic sound",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "8-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "It’s a giant hermit crab carrying an iron pot. Shocked, you fall and take damage.",
+              "lp": 0,
+              "next": "52"
+            }
+          }
+        ]
+      },
+      "8": {
+        "image":  {"type": "video","file": "9-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Now that you can tell directions, you decide to head for higher ground to grasp the island’s layout.\nBeyond the forest, you see an artificial wooden structure—but its ladder is broken halfway up.",
+        "choices": [
+          {
+            "text": "Slowly climb the broken ladder",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "9-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You slip and hit your knee painfully. Better to repair it.",
+              "lp": 0,
+              "next": "53"
+            }
+          },
+          {
+            "text": "Climb the tree instead",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "9-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Your shoe slips, you injure your foot. Again, better to repair the ladder.",
+              "lp": 0,
+              "next": "53"
+            }
+          },
+          {
+            "text": "Repair the ladder",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "9-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You gather branches and vines to fix it. It takes time, but you reach the lookout safely.",
+              "lp": 6,
+              "next": "9"
+            }
+          }
+        ]
+      },
+      "9": {
+      "image": {"type": "video","file": "10-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+      "text": "From the top of the lookout, you can see the entire island.\nIn the distance lies a white sandy beach and a clearly man-made road.\nYou mark its location on your compass, and your next destination is set.",
+      "next": "10",
+      "choices": []
+    },
+      "10": {
+        "image":  {"type": "video","file": "11-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You head toward the artificial road you spotted from the high ground.\nExiting the forest, you find a straight path lined neatly with palm trees on both sides.",
+        "choices": [
+          {
+            "text": "Hurry ahead",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "10-21.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You slip on a banana peel, sliding into the sand. Covered in grit, you reach a wooden sign—old, but well maintained.",
+              "lp": 0,
+              "next": "11"
+            }
+          },
+          {
+            "text": "Walk along the roadside",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "10-21.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Cautiously moving aside, your foot sinks into a muddy patch. Muddy all over, you arrive at the same wooden sign.",
+              "lp": 1,
+              "next": "11"
+            }
+          },
+          {
+            "text": "Walk down the center",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "10-21.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The sand is firm, small flowers bloom at the edges. Turning a curve, you arrive at the wooden sign.",
+              "lp": 5,
+              "next": "11"
+            }
+          }
+        ]
+      },
+      "11": {
+        "image":  {"type": "video","file": "11-10.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Following the sign, you come to a sudden clearing.\nAround a fountain, you notice many strange footprints.",
+        "choices": [
+          {
+            "text": "Drink from the fountain",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "11-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The water looks beautiful, but when you sip it, an intense saltiness burns your throat. Not drinkable. You retreat to a hammock to rest.",
+              "lp": 0,
+              "next": "54"
+            }
+          },
+          {
+            "text": "Follow the footprints",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "11-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "They lead into the forest. Suddenly, a giant crab bursts out. While fleeing, you scratch your arm on thorny vines before returning to rest in a hammock.",
+              "lp":0,
+              "next": "54"
+            }
+          },
+          {
+            "text": "Rest in a hammock",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "11-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You sink into its gentle sway, relaxing completely.",
+              "lp": 4,
+              "next": "12"
+            }
+          }
+        ]
+      },
+    "12": {
+        "image":  {"type": "video","file": "11-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "After a while, a rhythmic “clank, clank” echoes from deep within the forest.\nAt first you think it’s the wind, but it seems someone is chopping wood.\nCould there be another human on this deserted island…?",
+        "choices": [
+          {
+            "text": "Climb a tree to observe",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "12-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "From the treetop you spot a figure cutting wood, assembling something. You climb down and head that way.",
+              "lp": 5,
+              "next": "13"
+            }
+          },
+          {
+            "text": "Scout the surroundings carefully",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "12-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You notice an unnatural mound. When you step on it, coconuts rain down. Nearly hit, you decide to climb a tree to observe.",
+              "lp": 0,
+              "next": "55"
+            }
+          },
+          {
+            "text": "Head directly toward the sound",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "12-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The ground collapses under you and you fall into a deep hole—home of a giant mole. Escaping, you then climb a tree to observe.",
+              "lp": 0,
+              "next": "55"
+            }
+          }
+        ]
+      },
+
+      "13": {
+        "image":  {"type": "video","file": "13-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Heading toward the sound, you find a man chopping wood.\nWhen he notices you, he greets you with a smile—but the words he speaks are strange, in a language you’ve never heard before.",
+        "choices": [
+          {
+            "text": "Wave back",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "13-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You wave both hands. The man smiles warmly and nods, seeming reassured. It looks like your friendly intent got through.",
+              "lp": 6,
+              "next": "14"
+            }
+          },
+          {
+            "text": "Nod with a smile",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "13-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You nod with a forced smile. The man tilts his head, repeats the same words, and shows irritation. A fake smile is dangerous.",
+              "lp": 0,
+              "next": "14"
+            }
+          },
+          {
+            "text": "Keep your distance",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "13-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You stay cautious. The man suddenly shouts, speaking strange words in a loud voice, as if angry.",
+              "lp": 0,
+              "next": "14"
+            }
+          }
+        ]
+      },
+      "14": {
+        "image":  {"type": "video","file": "14-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "After the strange exchange, he suddenly points deeper into the forest and starts walking.",
+        "choices": [
+          {
+            "text": "Follow him obediently",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "14-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Following the woodcutter, you are led to a firm, well-made path.",
+              "lp": 6,
+              "next": "15"
+            }
+          },
+          {
+            "text": "Run into a different path",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "14-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You dash into the forest, but sharp branches cut your face and arms. Wounded, you end up following him anyway.",
+              "lp": 0,
+              "next": "15"
+            }
+          },
+          {
+            "text": "Stay put and watch",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "14-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You remain where you are. The woodcutter leaves, but moments later beastlike growls echo from the forest, and you rush to follow him.",
+              "lp": 0,
+              "next": "15"
+            }
+          }
+        ]
+      },
+      "15": {
+        "image":  {"type": "video","file": "15-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Beyond the forest stands an old pier. The boat there has holes and cannot be used.\nThe woodcutter gestures at the pier and boat, shaking his head and spreading his arms, as if trying to tell you something.",
+        "choices": [
+          {
+            "text": "Try to repair the boat",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "15-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You desperately try to patch the holes, but the leaks continue and you exhaust yourself. The woodcutter points deeper into the forest, revealing a hidden canoe. With this, you can escape the island!",
+              "lp": 0,
+              "next": "16"
+            }
+          },
+          {
+            "text": "Build a raft from the pier remains",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "15-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You struggle to assemble logs and planks, exhausting yourself. Just then, the woodcutter beckons you and reveals a hidden canoe. With this, you can escape the island!",
+              "lp": 0,
+              "next": "16"
+            }
+          },
+          {
+            "text": "Watch the woodcutter’s gestures carefully",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "15-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Watching closely, you realize he’s pointing into the forest. Following his lead, you find a sturdy hidden canoe. With this, you can escape the island!",
+              "lp": 6,
+              "next": "16"
+            }
+          }
+        ]
+      },
+      "16": {
+        "image": {"type": "video","file": "16-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Just as you try to set the canoe afloat, you feel a chilling gaze on your back.\nTurning around, you see an eerie mask staring at you from within the bushes—",
+        "next": "17",
+        "choices": []
+    },
+      "17": {
+        "image": {"type": "video","file": "17-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "From deep in the forest, masked tribesmen appear one after another.\n—There’s no time to hesitate. You must launch the canoe now!",
+        "next": "19",
+        "choices": []
+    },
+
+      "19": {
+        "image": {"type": "video","file": "18-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "The woodcutter confronts the tribesmen behind you, while pointing the way forward—northwest.\nWith trembling hands, you take out the compass and set your course by the needle.\nThe sea is calm, but you carry almost nothing: little food, little water. All you can do is keep rowing.",
+        "next": "20",
+        "choices": []
+    },
+      "20": {
+        "image": {"type": "video","file": "20-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "What weighs most heavily on your heart is leaving the woodcutter behind.\nIs he safe? Won’t the tribesmen attack him?\nWith no answers to these questions, you keep rowing desperately.",
+        "next": "21",
+        "choices": []
+    },
+
+      "21": {
+        "image":  {"type": "video","file": "21-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Drifting under the scorching sun, enduring thirst and hunger in the canoe, you spot a floating crate and a school of fish.",
+        "choices": [
+          {
+            "text": "Drink seawater",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "21-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Absolutely not! You reconsider and haul in the crate. Inside: hardtack, bottled water, a flare, and an old first-aid kit.",
+              "lp": 0,
+              "next": "22"
+            }
+          },
+          {
+            "text": "Haul up the crate",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "21-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "With all your strength, you pull it aboard. Inside: hardtack, bottled water, a flare, and an old first-aid kit. The timing feels as if someone prepared it for you.",
+              "lp": 7,
+              "next": "22"
+            }
+          },
+          {
+            "text": "Catch fish with your bare hands",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "21-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Impossible! You reconsider and grab the crate instead. Inside: hardtack, bottled water, a flare, and an old first-aid kit.",
+              "lp": 0,
+              "next": "22"
+            }
+          }
+        ]
+      },
+      "22": {
+        "image": {"type": "video","file": "22.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "The small boat struggles desperately against the growingly rough sea.\nThe distant island is still far away. Behind you, heavy clouds spread like a curtain, while the wind grows colder, sharper.",
+        "next": "24",
+        "choices": []
+    },
+
+
+      "24": {
+        "image":  {"type": "video","file": "24.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "The sky turns pitch black, thunder roars, and strong winds and towering waves batter the small boat.\nRain pours like a waterfall, your vision is completely white. The boat is on the verge of capsizing.",
+        "choices": [
+          {
+            "text": "Row with all your might",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "24-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You try to row desperately, but the storm’s force is overwhelming. Nearly swept away, the boat barely stays afloat. The storm passes after hours—you survive.",
+              "lp": 0,
+              "next": "25"
+            }
+          },
+          {
+            "text": "Lie low at the bottom",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "24-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You press yourself against the bottom to lower your center of gravity, letting the waves carry you. The boat stays afloat. After hours, the storm subsides—you survive.",
+              "lp": 8,
+              "next": "25"
+            }
+          },
+          {
+            "text": "Row into the waves",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "24-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You face the waves head-on, rowing furiously. You avoid capsizing, but your arms are exhausted. Luckily, the storm passes after hours—you survive.",
+              "lp": 0,
+              "next": "25"
+            }
+          }
+        ]
+      },
+
+      "25": {
+        "image":  {"type": "video","file": "25-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "After the storm, the sea grows quiet. Suddenly, a sharp dorsal fin cuts through the surface.\nA giant shark circles the boat, fixing you with its piercing gaze.\nHow you handle this situation depends entirely on your choice.",
+        "choices": [
+          {
+            "text": "Strike with the oar",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "25-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Summoning courage, you strike with the oar—but it backfires. The shark turns aggressive, violently shaking the boat, jaws wide open as if to bite through it whole!",
+              "lp": 0,
+              "next": "28"
+            }
+          },
+          {
+            "text": "Stay completely still",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "25-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You hold motionless, the shark circles, then halts. Relief is short-lived—its massive jaws open, lunging as if to bite through the boat!",
+              "lp": 8,
+              "next": "28"
+            }
+          },
+          {
+            "text": "Shout loudly",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "25-2.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You roar, “Uooooh!” The shark, excited, charges straight at you. The boat is rammed, and its gaping mouth opens to devour boat and all!",
+              "lp": 0,
+              "next": "28"
+            }
+          }
+        ]
+      },
+
+
+
+      "28": {
+        "image":  {"type": "video","file": "26.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "It’s hereeeeeee!",
+        "choices": [
+          {
+            "text":  "Strike with the oar",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "28-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "You slam the shark’s snout with the oar! Struck on its sensitive spot, the shark recoils in surprise.",
+              "lp": 7,
+              "next": "29"
+            }
+          },
+          {
+            "text": "Stay still",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "28-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "“If I stay still, it’ll leave…” Of course not. You end up striking the shark’s snout hard with the oar!",
+              "lp": 0,
+              "next": "29"
+            }
+          },
+          {
+            "text": "Shout loudly",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "28-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "“Uooooh!” you yell, but it only provokes the shark. Thinking better of it, you smash the snout with the oar!",
+              "lp": 0,
+              "next": "29"
+            }
+          }
+        ]
+      },
+
+
+      "29": {
+        "image": {"type": "video","file": "29-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Though you survived the danger, your heart still pounds violently.\nFar on the horizon in the dusk, a faint light flickers. A ship? A lighthouse? A glimmer of hope?",
+        "next": "30",
+        "choices": []
+    },
+      "30": {
+        "image": {"type": "video","file": "30-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Rowing onward with your last strength, you fire the flare from the crate and shout with all your might.",
+        "next": "31",
+        "choices": []
+    },
+
+
+
+      "31": {
+        "image": {"type": "video","file": "31-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "The flare seems to draw the attention of a distant ship.\nIt approaches, a rope is thrown, and the moment you are pulled onto the rescue ship’s deck, all strength leaves you and you collapse.",
+        "next": "32",
+        "choices": []
+    },
+      "32": {
+        "image": {"type": "video","file": "32-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Standing on the deck—was the familiar woodcutter.\nSmiling, he now speaks in a language you can understand.\n\n“You did well. Tell me, did you truly enjoy yourself?”",
+        "next": "34",
+        "choices": []
+    },
+
+      "34": {
+        "image": {"type": "video","file": "34-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "He reveals that he is the owner of the island, and that this “Deserted Island Survival” was an attraction available only to those who paid an enormous fee.\nTo heighten the realism, your memory was temporarily erased, and the dangers were carefully controlled.\n\nStunned, yet deep inside, you feel a true sense of having survived.",
+        "next": "35",
+        "choices": []
+    },
+
+      "35": {
+        "image":  {"type": "video","file": "32-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You surely have many questions, but for business reasons, not everything can be revealed.\n“One question only. What do you wish to know?”",
+        "choices": [
+          {
+            "text": "When will my memory return?",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "34-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "The memory-loss drug lasts two days. By tomorrow you’ll be back to normal!",
+              "lp": 4,
+              "next": "99"
+            }
+          },
+          {
+            "text": "Were the island’s creatures and sharks real??",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "34-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Of course not. They were all robots, controlled by AI. They looked real, didn’t they? But the tides and weather were genuine.",
+              "lp": 4,
+              "next": "99"
+            }
+          },
+          {
+            "text": "How much does this event cost?",
+            "correct": true,
+            "result": {
+              "result_image": {"type": "video","file": "34-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+              "text": "Including all insurance, it’s 300,000USD. With island rental, staff, and upkeep, there’s no profit… practically a volunteer service.",
+              "lp": 4,
+              "next": "99"
+            }
+          }
+        ]
+      },
+
+      "50": {
+        "image": {"type": "video","file": "2-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Following the narrow path, you hear the sound of water.\nA small stream comes into view—it looks like drinkable water.",
+        "next": "3",
+        "choices": []
+    },
+      "51": {
+        "image":{"type": "video","file": "3-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You discover brightly colored fruit in the forest.\nDrawn by its sweet aroma, you take a bite—juicy nectar spreads in your mouth, and your strength returns. Food won’t be a problem for a while.",
+        "next": "4",
+        "choices": []
+    },
+       "52": {
+        "image":{"type": "video","file": "8-3.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Venturing deeper into the cave, you arrive at an underground lake illuminated by faint light.\nThere, you find an old compass—at least now you can tell north, south, east, and west.",
+        "next": "8",
+        "choices": []
+    },
+       "53": {
+        "image": {"type": "video","file": "9-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Gathering branches and vines, you patch up the ladder.\nIt takes time, but you finally manage to climb up to the watchtower.",
+        "next": "9",
+        "choices": []
+    },
+
+      "54": {
+        "image": {"type": "video","file": "11-4.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "You lie back in the hammock. Its gentle sway eases all the tension from your body.",
+        "next": "12",
+        "choices": []
+    },
+      "55": {
+        "image":  {"type": "video","file": "12-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "Climbing a tall tree, you spot a figure chopping wood deep in the forest—assembling something.\nYou climb down and decide to head in that direction.",
+        "next": "13",
+        "choices": []
+    },
+
+      "99": {
+        "image": {"type": "video","file": "50-1.mp4","autoplay": true,"muted": true,"loop": false,"controls": false},
+        "text": "From the ship’s deck, you look back and see the island shrinking into the distance—lit up as if for a show.\nThe woodcutter grins slyly and says:\n\n“Whenever you feel like challenging yourself again, you’re always welcome back.”",
+        "button_label_c": "▶END",
+        "choices": [],
+        "next": "100"
+      },
+
+    "100": {
+        "image": "img_gameclear.png",
+        "text": "",
+        "button_label_c": "▶END",
+        "choices": []
+      }
+    }
+  }
+
